@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Srikant Kumar | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Srikant Kumar</h1>
+    <p>Digital Marketing Enthusiast | BBA Student</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a BBA student passionate about digital marketing, business growth, and online branding.
+        I am learning SEO, Google Ads, and social media marketing. My goal is to become a successful entrepreneur.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Digital Marketing Basics</li>
+        <li>SEO (Learning)</li>
+        <li>Google Ads (Beginner)</li>
+        <li>MS Excel</li>
+        <li>Content Writing</li>
+        <li>Social Media Management</li>
+    </ul>
+</section>
+
+<section id="services">
+    <h2>Services</h2>
+    <ul>
+        <li>Social Media Management</li>
+        <li>Basic SEO Setup</li>
+        <li>Content Creation</li>
+        <li>Ad Campaign Setup</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <ul>
+        <li>Portfolio Website Design</li>
+        <li>Google Ads Practice Campaigns</li>
+        <li>Social Media Growth Practice</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: srikant@example.com</p>
+    <p>Phone: +91-XXXXXXXXXX</p>
+</section>
+
+<footer>
+    <p>© 2026 Srikant Kumar | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
